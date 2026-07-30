@@ -1,0 +1,76 @@
+@import url('./navbar.css');
+@import url('./hero.css');
+@import url('./about.css');
+@import url('./skills.css');
+@import url('./footer.css');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a{
+    text-decoration: none;
+}
+
+:root {
+    --colr-60: #FFFFFF;
+    --color-30: #4B14A2;
+    --color-10: #000000;
+    --bg: #f0f0f0;
+}
+
+body {
+    background-color: var(--color-30);
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'inter', sans-serif;
+}
+
+.container {
+    margin:  0 auto;
+    max-width: 400px;
+    min-height: 100vh;
+    position: relative;
+    background-color: var(--bg);
+}
+
+header {
+    width: 100%;
+    padding: 10px 10px;
+
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--color-30);
+    overflow-x: hidden;
+    position: relative;
+
+    span{
+        font-weight: 100;
+        font-size: 18px;
+        display: block;
+        opacity: 0.7;
+    }
+}
+
+.button-flut {
+    position: fixed;
+    border-radius: 50%;
+    bottom: 20px;
+    right: 5px;
+    z-index: 1000;
+
+    &:hover{
+        transform: scale(1.15);
+        transition: .3s linear;
+    }
+}
+
+.container-body {
+    padding: 0 10px;
+}

@@ -1,0 +1,39 @@
+#navbar {
+    position: sticky;
+    width: 98%;
+    top: 10px;
+    margin:  0 auto;
+
+
+    background-color: var(--color-30);
+    border-radius: 40px;
+    padding: 10px 20px;
+    z-index: 100;
+}
+
+#navbar ul li a {
+    text-decoration: none;
+    opacity: 0.5;
+    color: var(--colr-60);
+    font-size: 14px;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+
+    li{
+        padding: 5px 10px;
+        border-radius: 40px;
+        transition: .5s ease-out;
+    }
+
+    li.ativo, li:hover {
+        background-color: #9370CC;
+
+        a{
+            opacity: 1;
+        }
+    }
+}

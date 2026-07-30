@@ -1,0 +1,52 @@
+#carrosel-container {
+    width: 100%;
+    overflow-x: hidden;
+    margin-bottom: 80px;
+}
+
+
+.slides{
+    display: flex;
+    width: 100%;
+    overflow: auto;
+    gap: 45px;
+}
+
+.card {
+    padding: 24px;
+    width: fit-content;
+    border-radius: 15px;
+    background-color: var(--colr-60);
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+    margin: 25px 0;
+
+    h5 {
+        margin: 20px 0;
+        font-size: 18px;
+        font-style: italic;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        span{
+            font-style: normal;
+            font-weight: 100;
+            font-size: 16px;
+            opacity: 0.6;
+        }
+    }
+
+    a:hover{
+        transition: .3s linear;
+        text-decoration: underline;
+    }
+}
+
+
+.img-cards{
+    display: block;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}

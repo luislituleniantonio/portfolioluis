@@ -2,6 +2,7 @@
 @import url('./hero.css');
 @import url('./about.css');
 @import url('./skills.css');
+@import url('./carrosel.css');
 @import url('./footer.css');
 
 * {
@@ -16,6 +17,12 @@ html {
 
 a{
     text-decoration: none;
+}
+
+h3 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 25px;
 }
 
 :root {
